@@ -1,5 +1,5 @@
-{% set version = "1.44.12" %}
-{% set hash = "7459cd7a476eef9a5a8044f5cd6b2dfa47cef0fcb74aefa951e154c5102b1199" %}
+{% set version = "1.44.14" %}
+{% set hash = "46d88885d6ef1863ef0f3622300a61c69f7d95424819751077c80ddebc4ca461" %}
 
 package:
   name: boto3
@@ -10,7 +10,7 @@ source:
   sha256: {{ hash }}
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: {{ PYTHON }} -m pip install . --no-deps --ignore-installed --no-cache-dir -vvv
 
