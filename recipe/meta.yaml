@@ -1,5 +1,5 @@
-{% set version = "1.44.19" %}
-{% set hash = "34e1d0fd923c25435c95131e9c2da4bef1c937d2fe2655d59f200601ab53f3fd" %}
+{% set version = "1.44.21" %}
+{% set hash = "4fd91567b81c77f45ef55843998a1f8a9afe1cd76b5696564911ad8ef7917803" %}
 
 package:
   name: boto3
