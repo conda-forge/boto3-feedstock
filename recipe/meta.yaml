@@ -1,5 +1,5 @@
-{% set version = "1.44.21" %}
-{% set hash = "4fd91567b81c77f45ef55843998a1f8a9afe1cd76b5696564911ad8ef7917803" %}
+{% set version = "1.44.22" %}
+{% set hash = "935fa4ec62e5dba5dda81175694249275b1c06a978d510de07670051428aff1d" %}
 
 package:
   name: boto3
@@ -21,7 +21,7 @@ requirements:
     - setuptools
   run:
     - python >={{ python_min }}
-    - botocore >=1.44.21,<1.45.0
+    - botocore >=1.44.22,<1.45.0
     - jmespath >=0.7.1,<2.0.0
     - s3transfer >=0.19.0,<0.20.0
 
